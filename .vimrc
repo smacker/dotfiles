@@ -58,3 +58,5 @@ set showcmd
 set scrolloff=3
 " Disable wrap by default
 set nowrap
+" Enable auto-indent
+filetype indent on
