@@ -37,9 +37,11 @@
     # Diff contents
     zero-style = syntax
     plus-style = syntax "#334036"
-    plus-emph-style = bold "#98c379" "#2f4635"
+    plus-emph-style = bold "#e7f4df" "#355c3d"
     minus-style = syntax "#403335"
-    minus-emph-style = bold "#e06c75" "#463034"
+    minus-emph-style = bold "#ffe9ed" "#70333e"
+    # Preserve syntax highlighting and distinguish moved code from edits.
+    map-styles = "bold purple => syntax #3b3047, bold cyan => syntax #243e43"
     whitespace-error-style = "#be5046" reverse
 
 [delta "two-light"]
@@ -69,7 +71,9 @@
     zero-style = syntax
     # Subtle tinted backgrounds for +/− lines on light terminals (e.g. ~#dfdfdf).
     plus-style = syntax "#e3f1e7"
-    plus-emph-style = bold "#50a14f" "#d7eadc"
+    plus-emph-style = bold "#245c2e" "#c8e6cc"
     minus-style = syntax "#f1e3e5"
-    minus-emph-style = bold "#e45649" "#ead6d9"
+    minus-emph-style = bold "#a02132" "#f2c7cc"
+    # Preserve syntax highlighting and distinguish moved code from edits.
+    map-styles = "bold purple => syntax #eee4f2, bold cyan => syntax #dfedf2"
     whitespace-error-style = "#ca1243" reverse
