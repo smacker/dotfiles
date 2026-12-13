@@ -48,3 +48,6 @@ source <(fzf --zsh)
 
 # Local overrides and extensions
 [[ -r "${HOME}/.zshrc.local" ]] && source "${HOME}/.zshrc.local"
+
+alias vim='nvim'
+export PATH="/opt/homebrew/opt/libpq/bin:$PATH"
