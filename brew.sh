@@ -36,6 +36,7 @@ brew install unar
 
 # dev
 brew install cmake
+brew install neovim
 brew install sqlite
 brew install libpq
 brew install kubernetes-cli

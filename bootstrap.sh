@@ -21,13 +21,14 @@ link_config() {
 }
 
 set -e
-mkdir -p "$HOME/.vim/swap" "$HOME/.vim/backup" "$HOME/.gnupg" "$HOME/.config"
+mkdir -p "$HOME/.vim/swap" "$HOME/.vim/backup" "$HOME/.gnupg" "$HOME/.config/nvim"
 
 link_config .zshrc .zshrc
 link_config .gitconfig .gitconfig
 link_config .gitignore .gitignore
 link_config .vimrc .vimrc
 link_config .vim/colors .vim/colors
+link_config config/nvim/init.vim .config/nvim/init.vim
 link_config .gnupg/gpg-agent.conf .gnupg/gpg-agent.conf
 link_config bat .config/bat
 link_config ghostty .config/ghostty
