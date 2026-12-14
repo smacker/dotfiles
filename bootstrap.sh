@@ -1,39 +1,38 @@
 #!/usr/bin/env bash
 
-# Bootstraps new mac
+# Bootstrap a new Mac
+cd "$(dirname "$0")" || exit 1
 
 source ./macos.sh
 source ./brew.sh
 source ./cask.sh
 
-# Create links
+# Never let ln follow an existing directory link and create a link inside it.
+link_config() {
+  local src="$PWD/$1" dest="$HOME/$2"
+  if [[ -L "$dest" && "$dest" -ef "$src" ]]; then
+    return 0
+  fi
+  if [[ -e "$dest" || -L "$dest" ]]; then
+    echo "Skipping existing $dest" >&2
+    return 1
+  fi
+  ln -s "$src" "$dest"
+}
 
-ln -s $(pwd)/.zshrc $HOME/.zshrc
+set -e
+mkdir -p "$HOME/.vim/swap" "$HOME/.vim/backup" "$HOME/.gnupg" "$HOME/.config"
 
-ln -s $(pwd)/.gitconfig $HOME/.gitconfig
-ln -s $(pwd)/.gitignore $HOME/.gitignore
+link_config .zshrc .zshrc
+link_config .gitconfig .gitconfig
+link_config .gitignore .gitignore
+link_config .vimrc .vimrc
+link_config .vim/colors .vim/colors
+link_config .gnupg/gpg-agent.conf .gnupg/gpg-agent.conf
+link_config bat .config/bat
+link_config ghostty .config/ghostty
+link_config config/mise .config/mise
+link_config delta/delta-two-theme.gitconfig .delta-two-theme.gitconfig
 
-mkdir -p $HOME/.vim
-mkdir -p $HOME/.vim/swap
-mkdir -p $HOME/.vim/backup
-ln -s $(pwd)/.vimrc $HOME/.vimrc
-ln -s $(pwd)/.vim/CSApprox.txt $HOME/.vim/CSApprox.txt
-ln -s $(pwd)/.vim/after $HOME/.vim/after
-ln -s $(pwd)/.vim/autoload $HOME/.vim/autoload
-ln -s $(pwd)/.vim/colors $HOME/.vim/colors
-ln -s $(pwd)/.vim/plugin $HOME/.vim/plugin
-ln -s $(pwd)/.vim/tags $HOME/.vim/tags
-
-mkdir -p $HOME/.gnupg
-ln -s $(pwd)/.gnupg/gpg-agent.conf $HOME/.gnupg/gpg-agent.conf
-
-mkdir -p $HOME/.config
-ln -s $(pwd)/bat $HOME/.config/bat
-ln -s $(pwd)/ghostty $HOME/.config/ghostty
-ln -s $(pwd)/config/mise $HOME/.config/mise
-
-ln -s $(pwd)/delta/delta-two-theme.gitconfig $HOME/.delta-two-theme.gitconfig
-
-# we need to rebuild bat cache after adding new theme
+# Rebuild the bat cache after adding themes
 bat cache --build
-
