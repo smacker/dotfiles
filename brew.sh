@@ -17,6 +17,7 @@ brew install git
 brew install wget
 brew install curl
 brew install imagemagick
+brew install ffmpeg
 
 # security
 brew install openssh
@@ -49,6 +50,9 @@ brew install docker
 brew install docker-compose
 brew install httpie
 brew install git-delta
+brew install difftastic
+brew install gh
+brew install uv
 brew install k6
 
 # zsh extensions

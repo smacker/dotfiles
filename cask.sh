@@ -22,7 +22,9 @@ brew install --cask whatsapp
 
 # dev
 brew install --cask zed
-brew install --cask beekeeper-studio
+brew install --cask tableplus
+brew install --cask visual-studio-code
+brew install --cask claude-code
 
 # work
 brew install --cask slack
