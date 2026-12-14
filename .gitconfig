@@ -17,7 +17,7 @@
 	whitespace = fix
 [core]
 	excludesfile = ~/.gitignore
-	editor = vim
+	editor = nvim
 	pager = delta --features=$(defaults read -globalDomain AppleInterfaceStyle > /dev/null 2>&1 && echo two-dark || echo two-light)
 [interactive]
 	diffFilter = delta --color-only --features=$(defaults read -globalDomain AppleInterfaceStyle > /dev/null 2>&1 && echo two-dark || echo two-light)
