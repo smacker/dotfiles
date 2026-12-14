@@ -23,6 +23,7 @@ link_config() {
 set -e
 mkdir -p "$HOME/.vim/swap" "$HOME/.vim/backup" "$HOME/.gnupg" "$HOME/.config/nvim"
 
+link_config .zprofile .zprofile
 link_config .zshrc .zshrc
 link_config .gitconfig .gitconfig
 link_config .gitignore .gitignore
