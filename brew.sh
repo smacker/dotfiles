@@ -31,6 +31,7 @@ brew install jq
 brew install fd
 brew install ripgrep
 brew install fzf
+brew install unar
 
 # dev
 brew install cmake

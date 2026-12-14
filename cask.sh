@@ -11,8 +11,6 @@ brew install --cask tailscale-app
 
 # utils
 brew install --cask keepingyouawake
-brew install --cask tomatobar
-brew install --cask rar
 
 # entertainment
 brew install --cask transmission
@@ -34,7 +32,7 @@ brew install --cask anki
 brew install --cask obsidian
 brew install --cask calibre
 brew install --cask raycast
-brew install --cask todoist
+brew install --cask todoist-app
 
 # fonts
 brew install --cask font-fira-code-nerd-font
