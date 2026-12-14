@@ -4,8 +4,7 @@
 cd "$(dirname "$0")" || exit 1
 
 source ./macos.sh
-source ./brew.sh
-source ./cask.sh
+brew bundle --no-upgrade || exit 1
 
 # Never let ln follow an existing directory link and create a link inside it.
 link_config() {
