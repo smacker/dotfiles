@@ -22,6 +22,7 @@ brew install imagemagick
 brew install openssh
 brew install gnupg
 brew install pinentry-mac
+brew install bitwarden-cli
 
 # utils
 brew install starship
@@ -34,6 +35,7 @@ brew install fzf
 # dev
 brew install cmake
 brew install sqlite
+brew install libpq
 brew install kubernetes-cli
 brew install awscli
 brew install go
