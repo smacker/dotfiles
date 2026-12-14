@@ -11,6 +11,7 @@ brew install --cask tailscale-app
 
 # utils
 brew install --cask keepingyouawake
+brew install --cask fluidvoice
 
 # entertainment
 brew install --cask transmission
