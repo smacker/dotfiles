@@ -26,6 +26,7 @@ brew install --cask zed
 brew install --cask tableplus
 brew install --cask visual-studio-code
 brew install --cask claude-code
+brew install --cask codex
 
 # work
 brew install --cask slack
